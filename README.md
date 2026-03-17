@@ -1,0 +1,1 @@
+- my terminal game for learning slovenian, its based on word frequency.
